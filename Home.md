@@ -1,0 +1,9 @@
+Welcome to the nala wiki!
+
+This wiki is designed to help you get up-to-speed on how to setup and modify the Nala voice assistant.
+
+As always, if you have any questions, feel free to reach out.
+
+Cheers!
+
+Jim
