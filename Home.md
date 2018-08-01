@@ -7,3 +7,5 @@ As always, if you have any questions, feel free to reach out.
 Cheers!
 
 Jim
+
+![](https://media.giphy.com/media/VDzVG8lvNRufu/giphy.gif)
